@@ -14,11 +14,17 @@
 */
 
 /* Table Styles */
-
-
+table.schedule {
+    background: white;
+    border: 10px outset rgb(153, 0, 153);
+    font-size: 0.75em;
+    width: 100%;
+}
 
 /* Table Cell Styles */
-
+table.schedule th, table.schedule td {
+    border: 1px solid gray;
+}
 
 
 /* Table Caption Styles */
